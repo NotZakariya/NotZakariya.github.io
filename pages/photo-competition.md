@@ -21,19 +21,19 @@ no_container: true
 
 <h2 class="prayer-name">Week V</h2>
 
-![alt text](../images/photo-competition/image-3.png)
+![alt text](../images/photo-competition/image-3-2.webp)
 Samana (The River Cam)
 
-![alt text](../images/photo-competition/image-4.png)
+![alt text](../images/photo-competition/image-4-1.webp)
 Samana (The River Cam)
 
-![alt text](../images/photo-competition/image-1.png)
+![alt text](../images/photo-competition/image-1-3.webp)
 Aliya (New Court, St John's)
 
-![alt text](../images/photo-competition/image-2.png)
+![alt text](../images/photo-competition/image-2-3.webp)
 Aliya (New Court, St John's)
 
-![alt text](../images/photo-competition/image.png)
+![alt text](../images/photo-competition/image-14.webp)
 Aliya (Emmanuel College, Cambridge)
 
 <h2 class="prayer-name">Week IV</h2>
