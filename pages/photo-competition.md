@@ -19,6 +19,23 @@ no_container: true
     <section class="prayer-grid" aria-label="Competition details">
 <article class="prayer-card" markdown="1">
 
+<h2 class="prayer-name">Week V</h2>
+
+![alt text](../images/photo-competition/image-3.png)
+Samana (The River Cam)
+
+![alt text](../images/photo-competition/image-4.png)
+Samana (The River Cam)
+
+![alt text](../images/photo-competition/image-1.png)
+Aliya (New Court, St John's)
+
+![alt text](../images/photo-competition/image-2.png)
+Aliya (New Court, St John's)
+
+![alt text](../images/photo-competition/image.png)
+Aliya (Emmanuel College, Cambridge)
+
 <h2 class="prayer-name">Week IV</h2>
 
 ![alt text](../images/photo-competition/image-13.webp)
